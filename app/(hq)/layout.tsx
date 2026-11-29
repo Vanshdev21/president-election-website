@@ -1,12 +1,8 @@
 import type { Metadata, Viewport } from "next";
-import { JetBrains_Mono, Space_Grotesk, Silkscreen } from "next/font/google";
 import GameProvider from "../../components/hq/GameProvider";
 import { Footer, HUD, MissionModal, Toasts } from "../../components/hq/Chrome";
 import "./hq.css";
 
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--f-mono" });
-const ui = Space_Grotesk({ subsets: ["latin"], variable: "--f-ui" });
-const px = Silkscreen({ subsets: ["latin"], weight: ["400", "700"], variable: "--f-px" });
 
 export const metadata: Metadata = {
   title: { default: "HACKQUEST — NIU Advanced Tech Club", template: "%s · HACKQUEST" },
@@ -17,7 +13,13 @@ export const viewport: Viewport = { themeColor: "#05060a", width: "device-width"
 
 export default function HQLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${mono.variable} ${ui.variable} ${px.variable}`}>
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Silkscreen:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+      </head>
       <body className="hq">
         <GameProvider>
           <HUD />
