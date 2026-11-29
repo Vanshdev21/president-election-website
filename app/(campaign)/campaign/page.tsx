@@ -1,5 +1,5 @@
-import Effects from "../components/Effects";
-import { Icon } from "../components/Icon";
+import Effects from "../../../components/Effects";
+import { Icon } from "../../../components/Icon";
 import {
   BOOT,
   CANDIDATE,
@@ -10,7 +10,7 @@ import {
   ROTATING,
   STATS,
   TICKER,
-} from "../components/content";
+} from "../../../components/content";
 
 export default function Home() {
   const fullName = `${CANDIDATE.first} ${CANDIDATE.last}`;

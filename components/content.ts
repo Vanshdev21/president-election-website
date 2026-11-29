@@ -6,13 +6,21 @@ export const CANDIDATE = {
   role: "for President",
   club: "Advanced Tech Club / Robotics",
   uni: "NIU",
-  // Campaign ends Saturday — set to Sat 28 Nov 2026, 11:59 PM IST. Change if the schedule changes.
   campaignEnds: "2026-11-28T23:59:59+05:30",
 };
 
 export const ROTATING = ["Learn.", "Build.", "Hack.", "Create.", "Repeat."];
 
-export const TICKER = ["HACKING", "CRYPTO", "NETWORKS", "EMBEDDED SYSTEMS", "AI / ML", "ROBOTICS", "OPEN SOURCE", "HACKATHONS"];
+export const TICKER = [
+  "HACKING",
+  "CRYPTO",
+  "NETWORKS",
+  "EMBEDDED SYSTEMS",
+  "AI / ML",
+  "ROBOTICS",
+  "OPEN SOURCE",
+  "HACKATHONS",
+];
 
 export const MISSING = [
   {
@@ -48,7 +56,14 @@ export const ROADMAP = [
     tag: "spec.json",
     title: "Spec a real lab",
     text: "A concrete, costed proposal for a club tech lab — not a wishlist.",
-    kit: ["Arduino + Pi kits", "Sensors & motors", "Soldering bench", "Isolated cyber range", "GPU workstation", "3D printer"],
+    kit: [
+      "Arduino + Pi kits",
+      "Sensors & motors",
+      "Soldering bench",
+      "Isolated cyber range",
+      "GPU workstation",
+      "3D printer",
+    ],
   },
   {
     tag: "git push --sponsors",
@@ -63,20 +78,70 @@ export const ROADMAP = [
 ];
 
 export const EXPLORE = [
-  { icon: "code", title: "How Programming Languages Work", text: "Go under the hood: compilers, interpreters, memory — then write a tiny language of our own.", tags: ["compilers", "c", "rust", "python"] },
-  { icon: "cube", title: "Build Your Own Projects & Tools", text: "Ship real things: CLIs, bots, web apps and dev tools that people on campus actually use.", tags: ["nextjs", "cli", "bots", "devtools"] },
-  { icon: "btc", title: "Ethereum / Crypto", text: "Smart contracts, wallets, how blockchains really work — and create your own cryptocurrency on a testnet.", tags: ["solidity", "web3", "testnet"] },
-  { icon: "wifi", title: "Ethical Hacking", text: "Wi-Fi, networks, CCTV — learn attacks to build defences, legally, in our own sandbox.", tags: ["ctf", "networking", "security"] },
-  { icon: "chip", title: "Hardware Hacking", text: "Arduino & Raspberry Pi: sensors, circuits, firmware — make physical things think.", tags: ["arduino", "raspberrypi", "iot"] },
-  { icon: "bot", title: "AI, Robotics & Real-World Builds", text: "Train models, wire them into robots and drones, and take them out of the notebook into the real world.", tags: ["ml", "robotics", "cv"] },
+  {
+    icon: "code",
+    title: "How Programming Languages Work",
+    text: "Go under the hood: compilers, interpreters, memory — then write a tiny language of our own.",
+    tags: ["compilers", "c", "rust", "python"],
+  },
+  {
+    icon: "cube",
+    title: "Build Your Own Projects & Tools",
+    text: "Ship real things: CLIs, bots, web apps and dev tools that people on campus actually use.",
+    tags: ["nextjs", "cli", "bots", "devtools"],
+  },
+  {
+    icon: "btc",
+    title: "Ethereum / Crypto",
+    text: "Smart contracts, wallets, how blockchains really work — and create your own cryptocurrency on a testnet.",
+    tags: ["solidity", "web3", "testnet"],
+  },
+  {
+    icon: "wifi",
+    title: "Ethical Hacking",
+    text: "Wi-Fi, networks, CCTV — learn attacks to build defences, legally, in our own sandbox.",
+    tags: ["ctf", "networking", "security"],
+  },
+  {
+    icon: "chip",
+    title: "Hardware Hacking",
+    text: "Arduino & Raspberry Pi: sensors, circuits, firmware — make physical things think.",
+    tags: ["arduino", "raspberrypi", "iot"],
+  },
+  {
+    icon: "bot",
+    title: "AI, Robotics & Real-World Builds",
+    text: "Train models, wire them into robots and drones, and take them out of the notebook into the real world.",
+    tags: ["ml", "robotics", "cv"],
+  },
 ];
 
 export const PERKS = [
-  { icon: "laptop", title: "Hands-on Learning", text: "Less slides, more keyboards" },
-  { icon: "users", title: "Real Projects", text: "Things that ship & get used" },
-  { icon: "bolt", title: "Hackathons & Buildathons", text: "Compete, build, win" },
-  { icon: "git", title: "Open Source Contribution", text: "Your code, on the world's repos" },
-  { icon: "mentor", title: "Industry & Expert Mentorship", text: "Learn from people who build" },
+  {
+    icon: "laptop",
+    title: "Hands-on Learning",
+    text: "Less slides, more keyboards",
+  },
+  {
+    icon: "users",
+    title: "Real Projects",
+    text: "Things that ship & get used",
+  },
+  {
+    icon: "bolt",
+    title: "Hackathons & Buildathons",
+    text: "Compete, build, win",
+  },
+  {
+    icon: "git",
+    title: "Open Source Contribution",
+    text: "Your code, on the world's repos",
+  },
+  {
+    icon: "mentor",
+    title: "Industry & Expert Mentorship",
+    text: "Learn from people who build",
+  },
 ];
 
 export const STATS = [
